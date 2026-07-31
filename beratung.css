@@ -162,6 +162,54 @@ a {
     text-align: center;
 }
 
+/* Ablaug der Beratung */
+
+.beratungscontainer {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: black solid 1px;
+    border-top:black solid 1px;
+    background-color: var(--main-color);
+    margin-top: 20px;
+    width: 100%;
+    height: 100%;
+    gap: 10px;
+}
+
+.left {
+    width: 30%;
+}
+
+.right {
+    width: 70%;
+    margin: 20px 40px 20px 20px;
+}
+
+.right table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.right tr {
+    border-bottom: 1px solid black;
+}
+
+.right td {
+    padding: 0;
+}
+
+.right td:first-child {
+    width: 20%;
+}
+
+.right td:last-child {
+    width: 80%;
+}
+
+.right h3 {
+    margin: 10px 5px;
+}
+
 /* Kommentar 2 */
 
 .zitatbox_2 {
@@ -172,6 +220,15 @@ a {
     border-top: black solid 1px;
     border-bottom: black solid 1px;
     align-items: center;
+    gap: 0px;
+}
+
+.zitat_2 {
+    font-family: "ivypresto-display", serif;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 23px;
+    padding: 5px 0px;
 }
 
 /* Footer */
@@ -206,7 +263,7 @@ footer {
 
 /* Responsive Design */
 
-@media screen and (max-width: 420px) {
+@media screen and (max-width: 350px) {
     .zitatbox_2 {
         display: flex;
         flex-direction: column;
@@ -253,6 +310,28 @@ footer {
 
     h1 {
         font-size: 38px;
+    }
+
+    .beratungscontainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right {
+        width: 90%;
+        margin: 20px 20px 20px 20px;
+    }
+
+    .right table {
+        margin-top: 0px;
+    }
+
+    .left h2 {
+        margin-bottom: 0px;
     }
 
 }
