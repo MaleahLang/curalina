@@ -157,6 +157,7 @@ a {
     object-fit: cover;
     border: #b8a292 solid 8px;
     margin: 20px 0px 20px 40px;
+    overflow: hidden;
 }
 
 .left {
@@ -186,7 +187,8 @@ a {
     height: 100%;
     margin: 0;
     object-fit: cover;
-    object-position: 30% 50%;
+    object-position: 30% 100%;
+    filter: grayscale(100%);
 }
 
 .left_2 {
@@ -343,6 +345,11 @@ footer {
     .arbeitcontainer {
         display: flex;
         flex-direction: column;
+    }
+
+    .arbeitsbild {
+        height: 300px;
+        object-position: 100% 20%;
     }
 
     .left_2 {
