@@ -180,11 +180,9 @@ p {
 .workshopcontainer {
     display: flex;
     border-bottom: black solid 1px;
-    text-align: center;
     width: 100%;
-    height: 200px;
+    height: 250px;
     display: flex;
-    align-items: center;
     justify-content: center;
 }
 
@@ -194,7 +192,7 @@ p {
     width: 100%;
     height: 100%;
     
-    background-image: url('workshop_2.jpg');
+    background-image: url('IMG_0384-copy.jpg');
     background-size: cover;
     background-position: center;
     filter: opacity(20%);
@@ -208,13 +206,14 @@ p {
     padding-top: 0px;
 }
 
-.workshopcontainer .button {
-    margin-top: 7px;
-}
-
 .workshopcontainer {
     position: relative;
     z-index: 2;
+}
+
+.zweispaltenlayout {
+    display: flex;
+    justify-content: space-between;
 }
 
 /* Kommentar2 */
@@ -317,7 +316,12 @@ footer {
     }
 
     .workshopcontainer {
-        height: 230px;
+        height: 300px;
+    }
+
+    .zweispaltenlayout {
+        display: flex;
+        flex-direction: column;
     }
 
     .eyecatcher {
